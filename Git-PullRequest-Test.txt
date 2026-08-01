@@ -1,0 +1,3 @@
+Character-Move
+Character-Jump
+Character-Attack
